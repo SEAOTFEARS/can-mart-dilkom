@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ekibimiz | Özel Canmart Özel Eğitim ve Rehabilitasyon Merkezi</title>
+    <meta name="description" content="Özel Canmart Düziçi uzman kadrosu: Kurum Müdürü, dil ve konuşma terapisti, çocuk gelişimi, okul öncesi ve özel eğitim öğretmenlerimiz.">
+    <meta name="robots" content="index, follow">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="app.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .director-wrapper {
+            position: relative;
+            display: inline-flex;
+            justify-content: center;
+            padding-top: 3.5rem;
+        }
+        .director-wrapper::before {
+            content: '';
+            position: absolute;
+            inset: -18px;
+            top: 24px;
+            border-radius: 42px;
+            background: radial-gradient(circle at 50% 0%, rgba(251, 191, 36, 0.55), rgba(212, 175, 55, 0.22) 45%, transparent 74%);
+            filter: blur(22px);
+            z-index: 0;
+            pointer-events: none;
+            animation: directorAura 4s ease-in-out infinite alternate;
+        }
+        @keyframes directorAura {
+            0% { opacity: 0.7; transform: scale(0.98); }
+            100% { opacity: 1; transform: scale(1.04); }
+        }
+        .director-crown {
+            position: absolute;
+            top: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 20;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 7rem;
+            height: 4.75rem;
+            border-radius: 9999px;
+            background: linear-gradient(135deg, #FEF9C3 0%, #FACC15 35%, #CA8A04 75%, #78350F 100%);
+            color: #1C1917;
+            border: 3px solid rgba(255, 251, 235, 0.98);
+            box-shadow: 0 18px 42px -6px rgba(212, 175, 55, 0.9), 0 0 34px rgba(253, 230, 138, 0.85), inset 0 2px 6px rgba(255, 255, 255, 0.8);
+            animation: crownFloat 3s ease-in-out infinite;
+        }
+        @keyframes crownFloat {
+            0%, 100% { transform: translateX(-50%) translateY(0px); }
+            50% { transform: translateX(-50%) translateY(-6px); }
+        }
+        .director-card {
+            border: 2.5px solid #D4AF37;
+            outline: 2px solid rgba(253, 230, 138, 0.45);
+            outline-offset: 4px;
+            box-shadow: 0 28px 65px -16px rgba(212, 175, 55, 0.55), 0 0 0 1px rgba(255, 215, 130, 0.4);
+        }
+    </style>
+</head>
+<body class="min-h-screen antialiased pb-28">
+    <header class="sticky top-0 z-40 px-3 sm:px-6 xl:px-10 pt-3">
+        <div class="max-w-[1440px] mx-auto glass-bar rounded-full px-4 sm:px-6 py-2.5 flex items-center justify-between gap-3 shadow-sm">
+            <a href="index.html" class="flex items-center gap-2.5 text-left shrink-0 group"><div class="w-9 h-9 rounded-full theme-btn-primary flex items-center justify-center font-serif font-semibold text-base">C</div><div class="leading-tight"><p class="font-serif font-semibold text-base sm:text-lg text-ink">Özel Canmart</p><p class="text-[10px] uppercase tracking-[0.16em] text-muted hidden sm:block">Özel Eğitim & Rehabilitasyon</p></div></a>
+            <div class="hidden md:flex flex-1 items-center justify-between gap-2 sm:gap-3 lg:gap-4 px-3.5 sm:px-6 py-2 rounded-full bg-sand/55 border border-forest/10 overflow-x-auto no-scrollbar max-w-md lg:max-w-xl xl:max-w-2xl mx-2 sm:mx-4" id="themePicker"></div>
+            <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
+                  <a href="https://wa.me/905534886301" target="_blank" rel="noopener" aria-label="WhatsApp" class="w-9 h-9 rounded-full bg-sand/70 hover:bg-[#25D366] hover:text-white text-ink flex items-center justify-center transition-all duration-300"><svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.17-4.94-4.37-.14-.2-1.18-1.57-1.18-2.99 0-1.42.74-2.12 1.01-2.41.26-.29.58-.36.77-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.82 2 .89 2.14.07.14.12.31.02.5-.1.2-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.13.59.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.28 2.3 1.42.29.14.46.12.63-.07.17-.2.72-.84.91-1.13.19-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.14.48.22.55.34.07.12.07.69-.17 1.37z"/></svg></a>
+                <a href="https://www.facebook.com/can.mart.2025?rdid=BGsj29o0iceK8N1b&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1Dt4Hjv6Bw%2F%3Fref%3D1#" target="_blank" rel="noopener" aria-label="Facebook" class="w-9 h-9 rounded-full bg-sand/70 hover:bg-[#1877F2] hover:text-white text-ink flex items-center justify-center transition-all duration-300"><svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M13.5 22v-8.2h2.76l.41-3.2H13.5V8.55c0-.93.26-1.56 1.59-1.56h1.7V4.12c-.29-.04-1.3-.12-2.48-.12-2.45 0-4.13 1.5-4.13 4.24v2.36H7.4v3.2h2.78V22h3.32z"/></svg></a>
+                <a href="https://www.instagram.com/canmartdilkomozelegitim/" target="_blank" rel="noopener" aria-label="Instagram" class="w-9 h-9 rounded-full bg-sand/70 hover:bg-gradient-to-tr hover:from-[#F58529] hover:via-[#DD2A7B] hover:to-[#8134AF] hover:text-white text-ink flex items-center justify-center transition-all duration-300"><svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2zm0 2A3.75 3.75 0 0 0 4 7.75v8.5A3.75 3.75 0 0 0 7.75 20h8.5A3.75 3.75 0 0 0 20 16.25v-8.5A3.75 3.75 0 0 0 16.25 4h-8.5zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm5.25-3.25a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5z"/></svg></a>
+            </div>
+        </div>
+    </header>
+
+    <aside class="hidden 2xl:flex full-spot-column left-3" aria-hidden="true">
+        <div class="relative z-10 w-40 rounded-[26px] soft-card border border-amber-300/45 shadow-2xl overflow-hidden flex flex-col">
+            <div class="aspect-[3/4] w-full overflow-hidden bg-sand">
+                <img src="ataturk1.jpg" onerror="this.src='https://placehold.co/300x400/16302B/F7F3ED?text=Ataturk'" alt="Mustafa Kemal Atatürk" class="w-full h-full object-cover object-top scale-[1.15] grayscale-[15%] contrast-105">
+            </div>
+            <div class="py-2.5 px-2 text-center">
+                <p class="font-serif text-xs font-semibold text-ink">Mustafa Kemal</p>
+                <p class="text-[10px] text-muted tracking-wider uppercase">Atatürk</p>
+            </div>
+        </div>
+    </aside>
+    <aside class="hidden 2xl:flex full-spot-column right-3" aria-hidden="true">
+        <div class="relative z-10 w-40 rounded-[26px] soft-card border border-amber-300/45 shadow-2xl overflow-hidden flex flex-col">
+            <div class="aspect-[3/4] w-full overflow-hidden bg-sand">
+                <img src="ataturk2.jpg" onerror="this.src='https://placehold.co/300x400/16302B/F7F3ED?text=Ataturk'" alt="Başöğretmen Atatürk" class="w-full h-full object-cover object-top scale-[1.15] scale-x-[-1.15] grayscale-[15%] contrast-105">
+            </div>
+            <div class="py-2.5 px-2 text-center">
+                <p class="font-serif text-xs font-semibold text-ink">Başöğretmen</p>
+                <p class="text-[10px] text-muted tracking-wider uppercase">1881 – 1938</p>
+            </div>
+        </div>
+    </aside>
+
+    <main class="max-w-[1440px] mx-auto px-4 sm:px-6 xl:px-12 pt-10 pb-10 relative z-20 page-animate">
+        <div class="text-center max-w-2xl mx-auto mb-10">
+            <p class="text-xs uppercase tracking-[0.18em] text-clay font-bold mb-2">Uzman Kadromuz</p>
+            <h1 class="font-serif text-3xl sm:text-4xl font-semibold text-ink">Sevgi ve uzmanlıkla yanınızda olan ekip</h1>
+            <p class="text-sm text-muted mt-3">Her bir uzmanımızın eğitim ve deneyim bilgilerine kartların altındaki <strong>Özgeçmiş</strong> butonundan ulaşabilirsiniz.</p>
+        </div>
+        <div id="directorContainer" class="flex justify-center mb-12"></div>
+        <div id="teamContainer" class="grid sm:grid-cols-2 gap-6 max-w-4xl mx-auto"></div>
+    </main>
+
+    <div id="cvModal" class="modal-backdrop fixed inset-0 z-50 bg-black/55 backdrop-blur-sm flex items-center justify-center p-4" onclick="if(event.target === this) window.closeCV()">
+        <div class="modal-panel soft-card rounded-[32px] max-w-lg w-full p-6 sm:p-8 relative">
+            <button type="button" onclick="window.closeCV()" aria-label="Kapat" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-sand text-ink hover:bg-clay hover:text-white flex items-center justify-center transition-colors"><i data-lucide="x" class="w-4 h-4"></i></button>
+            <div class="flex items-center gap-4 mb-5">
+                <img id="cvImg" src="" alt="" class="w-20 h-20 rounded-2xl object-cover object-top border border-forest/15">
+                <div>
+                    <span id="cvBadge" class="inline-block px-2.5 py-0.5 rounded-full bg-sand text-clay text-[11px] font-bold mb-1">Uzman</span>
+                    <h3 id="cvName" class="font-serif text-2xl font-semibold text-ink"></h3>
+                    <p id="cvRole" class="text-xs text-muted"></p>
+                </div>
+            </div>
+            <div class="space-y-3 text-sm">
+                <div class="p-3.5 rounded-2xl bg-sand/50"><p class="text-[11px] uppercase tracking-wider text-muted font-bold">Eğitim Bilgisi</p><p id="cvEdu" class="text-ink font-medium mt-1 whitespace-pre-line leading-relaxed"></p></div>
+                <div class="p-3.5 rounded-2xl bg-sand/50"><p class="text-[11px] uppercase tracking-wider text-muted font-bold">İş Bilgisi</p><p id="cvExp" class="text-ink font-medium mt-1 whitespace-pre-line leading-relaxed"></p></div>
+            </div>
+            <button type="button" onclick="window.closeCV()" class="theme-btn-primary w-full mt-6 py-3 rounded-full text-sm font-semibold">Kapat</button>
+        </div>
+    </div>
+
+    <nav class="fixed bottom-4 left-1/2 -translate-x-1/2 z-40 w-[calc(100%-1.5rem)] max-w-xl lg:w-[calc(100%-4rem)] lg:max-w-5xl xl:max-w-6xl">
+        <div class="glass-bar rounded-full p-1.5 sm:p-2 shadow-2xl flex items-center gap-1 overflow-x-auto no-scrollbar">
+            <a href="index.html" class="dock-item px-3.5 sm:px-4 py-2.5 lg:flex-1 lg:justify-center lg:py-3 rounded-full text-xs lg:text-sm font-semibold flex items-center gap-2 whitespace-nowrap shrink-0"><i data-lucide="home" class="w-4 h-4"></i><span>Ana Sayfa</span></a>
+            <a href="ekip.html" class="dock-item active px-3.5 sm:px-4 py-2.5 lg:flex-1 lg:justify-center lg:py-3 rounded-full text-xs lg:text-sm font-semibold flex items-center gap-2 whitespace-nowrap shrink-0"><i data-lucide="users" class="w-4 h-4"></i><span>Ekibimiz</span></a>
+            <a href="siniflar.html" class="dock-item px-3.5 sm:px-4 py-2.5 lg:flex-1 lg:justify-center lg:py-3 rounded-full text-xs lg:text-sm font-semibold flex items-center gap-2 whitespace-nowrap shrink-0"><i data-lucide="layout-grid" class="w-4 h-4"></i><span>Sınıflarımız</span></a>
+            <a href="etkinlikler.html" class="dock-item px-3.5 sm:px-4 py-2.5 lg:flex-1 lg:justify-center lg:py-3 rounded-full text-xs lg:text-sm font-semibold flex items-center gap-2 whitespace-nowrap shrink-0"><i data-lucide="camera" class="w-4 h-4"></i><span>Etkinlikler</span></a>
+            <a href="iletisim.html" class="dock-item px-3.5 sm:px-4 py-2.5 lg:flex-1 lg:justify-center lg:py-3 rounded-full text-xs lg:text-sm font-semibold flex items-center gap-2 whitespace-nowrap shrink-0"><i data-lucide="phone-call" class="w-4 h-4"></i><span>İletişime Geç</span></a>
+            <a href="isbasvurusu.html" class="dock-item px-3.5 sm:px-4 py-2.5 lg:flex-1 lg:justify-center lg:py-3 rounded-full text-xs lg:text-sm font-semibold flex items-center gap-2 whitespace-nowrap shrink-0"><i data-lucide="briefcase" class="w-4 h-4"></i><span>İş Başvurusu</span></a>
+        </div>
+    </nav>
+
+    <script>
+        const team = [
+            {
+                name: 'Sibel Mart',
+                role: 'Kurum Müdürü & Özel Eğitim Alanı Öğretmeni',
+                badge: 'Kurum Müdürü',
+                isDirector: true,
+                edu: '• Ağrı Eğitim Fakültesi - Sınıf Öğretmenliği\n• Konuşma Koçluğu Eğitimi, Otizm Eğitimi, Nörobilim Eğitimi',
+                exp: '• Özel Can Mart Rehabilitasyon Merkezi - Kurum Müdürü & Özel Eğitim Alanı Öğretmeni (2008 - Halen)',
+                img: 'sibel.jpg'
+            },
+            {
+                name: 'Fatma İrem Aksay',
+                role: 'Dil ve Konuşma Terapisti',
+                badge: 'Dil & Konuşma Terapisi',
+                edu: '• Ankara Yıldırım Beyazıt Üniversitesi - Dil ve Konuşma Terapisi Bölümü (2026 Mezun)\n• Sertifikalar: DIR 101 Floortime, ETEÇOM2 Uygulayıcılığı, ERÖT (Erken Okuryazarlık Testi)\n• Akıcılık, Nörolojik, Yetişkin ve Çocuk Grubu Uzmanlaşma Eğitimleri (Prof. J. Scott Yaruss - Nöroçeşitlilik Temelli Danışmanlık)',
+                exp: '• Bilkent, Etlik ve Adana Şehir Hastaneleri - Klinik Staj\n• AYBÜKOM & Özel Eğitim Merkezleri - Klinik Staj\n• I. Ankara Kekemelik ve Sanat Sempozyumu - Düzenleme Kurulu Üyesi',
+                img: 'irem.jpg'
+            },
+            {
+                name: 'Sultan Düzcü',
+                role: 'Okul Öncesi & Özel Eğitim Uzman Öğretici',
+                badge: 'Uzman Öğretici',
+                edu: '• Erzincan Üniversitesi - Okul Öncesi Öğretmenliği Bölümü',
+                exp: '• Özel Eğitim Alanı - Uzman Öğretici (5 Yıllık Deneyim)',
+                img: 'sultan.jpg'
+            },
+            {
+                name: 'İrem Ay Tuzcu',
+                role: 'Özel Eğitim & Çocuk Gelişimi Öğretmeni',
+                badge: 'Çocuk Gelişimi',
+                edu: '• Atatürk Üniversitesi - Çocuk Gelişimi Bölümü\n• MEB Onaylı Özel Eğitim Sertifikası',
+                exp: '• Düziçi Uygulama Okulu - Özel Eğitim Öğretmeni\n• Adana / Doğada Bir Gün Organizasyonu - Lider Öğretici\n• Serik Tekeli İlkokulu & Harun Reşit İlkokulu - Stajyer Ana Sınıfı Öğretmeni',
+                img: 'iremm.jpg'
+            },
+            {
+                name: 'Elif Gündeş',
+                role: 'Sınıf Öğretmeni & Özel Eğitim Öğretmeni',
+                badge: 'Sınıf Öğretmenliği',
+                edu: '• Çanakkale Onsekiz Mart Üniversitesi - Sınıf Öğretmenliği (2018 - 2022)',
+                exp: '• Can Mart DİLKOM Özel Eğitim ve Rehabilitasyon Merkezi - Öğretmen (2022 - Halen)',
+                img: 'eliff.jpg'
+            }
+        ];
+
+        function createTeamCard(person, idx) {
+            if (person.isDirector) {
+                return `
+                    <div class="director-wrapper w-full max-w-md">
+                        <div class="director-crown" aria-label="Kurum Müdürü Tacı">
+                            <i data-lucide="crown" class="w-12 h-12 stroke-[2.2]"></i>
+                        </div>
+                        <article class="soft-card director-card rounded-[36px] overflow-hidden flex flex-col w-full h-[475px]">
+                            <div class="relative h-[78%] w-full overflow-hidden bg-sand">
+                                <img src="${person.img}" onerror="this.src='https://placehold.co/600x700/ECE3D5/16302B?text=${encodeURIComponent(person.name)}'" alt="${person.name}" class="w-full h-full object-cover object-top transition-transform duration-700 hover:scale-105">
+                                <div class="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-stone-950/85 via-stone-950/35 to-transparent pointer-events-none"></div>
+                                <span class="absolute bottom-3.5 left-1/2 -translate-x-1/2 px-4 py-1.5 rounded-full bg-gradient-to-r from-amber-200 via-yellow-400 to-amber-500 text-stone-950 text-xs font-extrabold tracking-wide shadow-xl flex items-center gap-1.5 whitespace-nowrap border border-amber-100/80">
+                                    <i data-lucide="award" class="w-4 h-4"></i> ${person.badge}
+                                </span>
+                            </div>
+                            <div class="h-[22%] px-6 py-3 flex items-center justify-between gap-3 bg-gradient-to-r from-stone-950 via-stone-900 to-stone-950 text-amber-50 border-t border-amber-400/50">
+                                <div class="min-w-0">
+                                    <h3 class="font-serif font-semibold text-xl text-amber-200 truncate">${person.name}</h3>
+                                    <p class="text-[11px] text-amber-100/80 truncate">${person.role}</p>
+                                </div>
+                                <button type="button" onclick="window.openCV(${idx})" class="px-5 py-2.5 rounded-full text-xs font-bold shrink-0 transition-all hover:scale-105 bg-gradient-to-r from-amber-200 via-yellow-400 to-amber-500 text-stone-950 shadow-lg border border-amber-100/60">Özgeçmiş</button>
+                            </div>
+                        </article>
+                    </div>
+                `;
+            }
+
+            return `
+                <article class="soft-card spotlight-card rounded-[30px] overflow-hidden flex flex-col h-[410px]">
+                    <div class="relative h-[78%] w-full overflow-hidden bg-sand">
+                        <img src="${person.img}" onerror="this.src='https://placehold.co/600x700/ECE3D5/16302B?text=${encodeURIComponent(person.name)}'" alt="${person.name}" class="w-full h-full object-cover object-top transition-transform duration-500 hover:scale-105">
+                    </div>
+                    <div class="h-[22%] px-5 py-3 flex items-center justify-between gap-3">
+                        <div class="min-w-0">
+                            <h3 class="font-serif font-semibold text-base text-ink truncate">${person.name}</h3>
+                            <p class="text-[11px] text-muted truncate">${person.role}</p>
+                        </div>
+                        <button type="button" onclick="window.openCV(${idx})" class="theme-btn-primary px-4 py-2 rounded-full text-xs font-semibold shrink-0 transition-all hover:scale-105">Özgeçmiş</button>
+                    </div>
+                </article>
+            `;
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            document.getElementById('directorContainer').innerHTML = createTeamCard(team[0], 0);
+            document.getElementById('teamContainer').innerHTML = team.slice(1).map((p, i) => createTeamCard(p, i + 1)).join('');
+            if (typeof bindSpotlights === 'function') bindSpotlights();
+            if (window.lucide) lucide.createIcons();
+        });
+
+        window.openCV = function(idx) {
+            const p = team[idx];
+            if (!p) return;
+            const imgEl = document.getElementById('cvImg');
+            imgEl.onerror = () => { imgEl.src = `https://placehold.co/200x200/ECE3D5/16302B?text=${encodeURIComponent(p.name)}`; };
+            imgEl.src = p.img;
+            document.getElementById('cvBadge').textContent = p.badge;
+            document.getElementById('cvName').textContent = p.name;
+            document.getElementById('cvRole').textContent = p.role;
+            document.getElementById('cvEdu').textContent = p.edu;
+            document.getElementById('cvExp').textContent = p.exp;
+            document.getElementById('cvModal').classList.add('open');
+            if (window.lucide) lucide.createIcons();
+        };
+
+        window.closeCV = function() { document.getElementById('cvModal').classList.remove('open'); };
+        document.addEventListener('keydown', (e) => { if (e.key === 'Escape') window.closeCV(); });
+    </script>
+</body>
+</html>

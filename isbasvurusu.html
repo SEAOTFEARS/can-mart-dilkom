@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>İş Başvurusu | Özel Canmart Özel Eğitim ve Rehabilitasyon Merkezi</title>
+    <meta name="description" content="Özel Canmart Düziçi kariyer ve iş başvurusu formu. Özel eğitim öğretmeni, fizyoterapist, dil terapisti ve psikolog başvuruları.">
+    <meta name="robots" content="index, follow">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="app.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="min-h-screen antialiased pb-28">
+    <header class="sticky top-0 z-40 px-3 sm:px-6 xl:px-10 pt-3">
+        <div class="max-w-[1440px] mx-auto glass-bar rounded-full px-4 sm:px-6 py-2.5 flex items-center justify-between gap-3 shadow-sm">
+            <a href="index.html" class="flex items-center gap-2.5 text-left shrink-0"><div class="w-9 h-9 rounded-full theme-btn-primary flex items-center justify-center font-serif font-semibold text-base">C</div><div class="leading-tight"><p class="font-serif font-semibold text-base sm:text-lg text-ink">Özel Canmart</p><p class="text-[10px] uppercase tracking-[0.16em] text-muted hidden sm:block">Özel Eğitim & Rehabilitasyon</p></div></a>
+            <div class="hidden md:flex flex-1 items-center justify-between gap-2 sm:gap-3 lg:gap-4 px-3.5 sm:px-6 py-2 rounded-full bg-sand/55 border border-forest/10 overflow-x-auto no-scrollbar max-w-md lg:max-w-xl xl:max-w-2xl mx-2 sm:mx-4" id="themePicker"></div>
+            <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
+                  <a href="https://wa.me/905534886301" target="_blank" rel="noopener" aria-label="WhatsApp" class="w-9 h-9 rounded-full bg-sand/70 hover:bg-[#25D366] hover:text-white text-ink flex items-center justify-center transition-all duration-300"><svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.82 14.01c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.17-4.94-4.37-.14-.2-1.18-1.57-1.18-2.99 0-1.42.74-2.12 1.01-2.41.26-.29.58-.36.77-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.82 2 .89 2.14.07.14.12.31.02.5-.1.2-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.13.59.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.28 2.3 1.42.29.14.46.12.63-.07.17-.2.72-.84.91-1.13.19-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.14.48.22.55.34.07.12.07.69-.17 1.37z"/></svg></a>
+                <a href="https://www.facebook.com/can.mart.2025?rdid=BGsj29o0iceK8N1b&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1Dt4Hjv6Bw%2F%3Fref%3D1#" target="_blank" rel="noopener" aria-label="Facebook" class="w-9 h-9 rounded-full bg-sand/70 hover:bg-[#1877F2] hover:text-white text-ink flex items-center justify-center transition-all duration-300"><svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M13.5 22v-8.2h2.76l.41-3.2H13.5V8.55c0-.93.26-1.56 1.59-1.56h1.7V4.12c-.29-.04-1.3-.12-2.48-.12-2.45 0-4.13 1.5-4.13 4.24v2.36H7.4v3.2h2.78V22h3.32z"/></svg></a>
+                <a href="https://www.instagram.com/canmartdilkomozelegitim/" target="_blank" rel="noopener" aria-label="Instagram" class="w-9 h-9 rounded-full bg-sand/70 hover:bg-gradient-to-tr hover:from-[#F58529] hover:via-[#DD2A7B] hover:to-[#8134AF] hover:text-white text-ink flex items-center justify-center transition-all duration-300"><svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2zm0 2A3.75 3.75 0 0 0 4 7.75v8.5A3.75 3.75 0 0 0 7.75 20h8.5A3.75 3.75 0 0 0 20 16.25v-8.5A3.75 3.75 0 0 0 16.25 4h-8.5zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm5.25-3.25a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5z"/></svg></a>
+            </div>
+        </div>
+    </header>
+
+    <aside class="hidden 2xl:flex full-spot-column left-3" aria-hidden="true">
+        <div class="relative z-10 w-40 rounded-[26px] soft-card border border-amber-300/45 shadow-2xl overflow-hidden flex flex-col">
+            <div class="aspect-[3/4] w-full overflow-hidden bg-sand">
+                <img src="ataturk1.jpg" onerror="this.src='https://placehold.co/300x400/16302B/F7F3ED?text=Ataturk'" alt="Mustafa Kemal Atatürk" class="w-full h-full object-cover object-top grayscale-[15%] contrast-105" style="transform: scale(1.15);">
+            </div>
+            <div class="py-2.5 px-2 text-center">
+                <p class="font-serif text-xs font-semibold text-ink">Mustafa Kemal</p>
+                <p class="text-[10px] text-muted tracking-wider uppercase">Atatürk</p>
+            </div>
+        </div>
+    </aside>
+    <aside class="hidden 2xl:flex full-spot-column right-3" aria-hidden="true">
+        <div class="relative z-10 w-40 rounded-[26px] soft-card border border-amber-300/45 shadow-2xl overflow-hidden flex flex-col">
+            <div class="aspect-[3/4] w-full overflow-hidden bg-sand">
+                <img src="ataturk2.jpg" onerror="this.src='https://placehold.co/300x400/16302B/F7F3ED?text=Ataturk'" alt="Başöğretmen Atatürk" class="w-full h-full object-cover object-top grayscale-[15%] contrast-105" style="transform: scaleX(-1.15) scaleY(1.15);">
+            </div>
+            <div class="py-2.5 px-2 text-center">
+                <p class="font-serif text-xs font-semibold text-ink">Başöğretmen</p>
+                <p class="text-[10px] text-muted tracking-wider uppercase">1881 – 1938</p>
+            </div>
+        </div>
+    </aside>
+
+    <main class="max-w-[1440px] mx-auto px-4 sm:px-6 xl:px-12 pt-10 pb-10 relative z-20 page-animate">
+        <div class="text-center max-w-2xl mx-auto mb-10">
+            <p class="text-xs uppercase tracking-[0.18em] text-clay font-bold mb-2">Kariyer</p>
+            <h1 class="font-serif text-3xl sm:text-4xl font-semibold text-ink">İş Başvurusu</h1>
+            <p class="text-sm text-muted mt-3">Özel Canmart ailesine katılmak için bilgilerinizi doldurun, CV ve diploma belgenizi ekleyerek başvurunuzu iletin.</p>
+        </div>
+        <form id="applicationForm" onsubmit="handleApplicationSubmit(event)" class="max-w-3xl mx-auto soft-card rounded-[32px] p-6 sm:p-8 space-y-5">
+            <div class="grid sm:grid-cols-2 gap-4">
+                <div class="space-y-1.5"><label class="text-xs font-semibold text-muted">Ad Soyad</label><input id="appName" type="text" required placeholder="Adınız Soyadınız" class="theme-input w-full px-4 py-3 rounded-2xl text-sm"></div>
+                <div class="space-y-1.5"><label class="text-xs font-semibold text-muted">E-posta</label><input id="appEmail" type="email" required placeholder="ornek@mail.com" class="theme-input w-full px-4 py-3 rounded-2xl text-sm"></div>
+            </div>
+            <div class="grid sm:grid-cols-2 gap-4">
+                <div class="space-y-1.5"><label class="text-xs font-semibold text-muted">Telefon</label><input id="appPhone" type="tel" required placeholder="05XX XXX XX XX" class="theme-input w-full px-4 py-3 rounded-2xl text-sm"></div>
+                <div class="space-y-1.5">
+                    <label class="text-xs font-semibold text-muted">Başvurulan Pozisyon</label>
+                    <select id="appRole" class="theme-input w-full px-4 py-3 rounded-2xl text-sm"><option>Özel Eğitim Alan Öğretmeni</option><option>Dil ve Konuşma Terapisti</option><option>Fizyoterapist</option><option>Psikolog / PDR</option><option>Ergoterapist</option><option>Okul Öncesi / Çocuk Gelişimi</option><option>Diğer</option></select>
+                </div>
+            </div>
+            <div class="grid sm:grid-cols-2 gap-4 pt-1">
+                <label class="group cursor-pointer block rounded-2xl border-2 border-dashed border-forest/20 hover:border-clay p-5 text-center transition-all bg-sand/30">
+                    <input id="appCv" type="file" accept=".pdf,.doc,.docx,.jpg,.png" class="hidden" onchange="window.updateFileLabel(this, 'cvLabel')">
+                    <div class="w-11 h-11 rounded-2xl bg-paper text-clay flex items-center justify-center mx-auto mb-2 shadow-sm group-hover:scale-105 transition-transform"><i data-lucide="file-text" class="w-5 h-5"></i></div>
+                    <p class="text-sm font-semibold text-ink">CV Yükle</p>
+                    <p id="cvLabel" class="text-[11px] text-muted mt-1 truncate">PDF, DOC veya görsel seçin</p>
+                </label>
+                <label class="group cursor-pointer block rounded-2xl border-2 border-dashed border-forest/20 hover:border-clay p-5 text-center transition-all bg-sand/30">
+                    <input id="appDiploma" type="file" accept=".pdf,.doc,.docx,.jpg,.png" class="hidden" onchange="window.updateFileLabel(this, 'diplomaLabel')">
+                    <div class="w-11 h-11 rounded-2xl bg-paper text-forest flex items-center justify-center mx-auto mb-2 shadow-sm group-hover:scale-105 transition-transform"><i data-lucide="graduation-cap" class="w-5 h-5"></i></div>
+                    <p class="text-sm font-semibold text-ink">Diploma Belgesi Yükle</p>
+                    <p id="diplomaLabel" class="text-[11px] text-muted mt-1 truncate">PDF, DOC veya görsel seçin</p>
+                </label>
+            </div>
+            <div class="space-y-1.5"><label class="text-xs font-semibold text-muted">Kısa Ön Yazı / Deneyim Özeti</label><textarea id="appNote" rows="3" placeholder="Kendinizden ve deneyimlerinizden kısaca bahsedin..." class="theme-input w-full px-4 py-3 rounded-2xl text-sm resize-none"></textarea></div>
+            <button type="submit" class="theme-btn-primary w-full py-3.5 rounded-full text-sm font-semibold shadow-md flex items-center justify-center gap-2"><i data-lucide="send" class="w-4 h-4"></i> Başvuruyu Gönder (canmartdilkom@gmail.com)</button>
+        </form>
+    </main>
+
+    <div id="toast" class="fixed top-20 right-4 z-50 px-5 py-3 rounded-2xl shadow-xl text-sm font-semibold opacity-0 pointer-events-none transition-all duration-300 translate-y-2" style="background: var(--c-forest); color: var(--c-btn-text);"></div>
+
+    <nav class="fixed bottom-4 left-1/2 -translate-x-1/2 z-40 w-[calc(100%-1.5rem)] max-w-xl lg:w-[calc(100%-4rem)] lg:max-w-5xl xl:max-w-6xl">
+        <div class="glass-bar rounded-full p-1.5 sm:p-2 shadow-2xl flex items-center gap-1 overflow-x-auto no-scrollbar">
+            <a href="index.html" class="dock-item px-3.5 sm:px-4 py-2.5 lg:flex-1 lg:justify-center lg:py-3 rounded-full text-xs lg:text-sm font-semibold flex items-center gap-2 whitespace-nowrap shrink-0"><i data-lucide="home" class="w-4 h-4"></i><span>Ana Sayfa</span></a>
+            <a href="ekip.html" class="dock-item px-3.5 sm:px-4 py-2.5 lg:flex-1 lg:justify-center lg:py-3 rounded-full text-xs lg:text-sm font-semibold flex items-center gap-2 whitespace-nowrap shrink-0"><i data-lucide="users" class="w-4 h-4"></i><span>Ekibimiz</span></a>
+            <a href="siniflar.html" class="dock-item px-3.5 sm:px-4 py-2.5 lg:flex-1 lg:justify-center lg:py-3 rounded-full text-xs lg:text-sm font-semibold flex items-center gap-2 whitespace-nowrap shrink-0"><i data-lucide="layout-grid" class="w-4 h-4"></i><span>Sınıflarımız</span></a>
+            <a href="etkinlikler.html" class="dock-item px-3.5 sm:px-4 py-2.5 lg:flex-1 lg:justify-center lg:py-3 rounded-full text-xs lg:text-sm font-semibold flex items-center gap-2 whitespace-nowrap shrink-0"><i data-lucide="camera" class="w-4 h-4"></i><span>Etkinlikler</span></a>
+            <a href="iletisim.html" class="dock-item px-3.5 sm:px-4 py-2.5 lg:flex-1 lg:justify-center lg:py-3 rounded-full text-xs lg:text-sm font-semibold flex items-center gap-2 whitespace-nowrap shrink-0"><i data-lucide="phone-call" class="w-4 h-4"></i><span>İletişime Geç</span></a>
+            <a href="isbasvurusu.html" class="dock-item active px-3.5 sm:px-4 py-2.5 lg:flex-1 lg:justify-center lg:py-3 rounded-full text-xs lg:text-sm font-semibold flex items-center gap-2 whitespace-nowrap shrink-0"><i data-lucide="briefcase" class="w-4 h-4"></i><span>İş Başvurusu</span></a>
+        </div>
+    </nav>
+
+    <script>
+        window.updateFileLabel = function(input, labelId) {
+            const label = document.getElementById(labelId);
+            if (!label) return;
+            if (input.files && input.files.length > 0) {
+                label.textContent = input.files[0].name;
+                label.classList.add('text-clay', 'font-semibold');
+            } else {
+                label.textContent = 'PDF, DOC veya görsel seçin';
+                label.classList.remove('text-clay', 'font-semibold');
+            }
+        };
+
+        window.handleApplicationSubmit = function(e) {
+            e.preventDefault();
+            const name = document.getElementById('appName').value.trim();
+            const email = document.getElementById('appEmail').value.trim();
+            const phone = document.getElementById('appPhone').value.trim();
+            const role = document.getElementById('appRole').value;
+            const note = document.getElementById('appNote').value.trim();
+            const cvInput = document.getElementById('appCv');
+            const dipInput = document.getElementById('appDiploma');
+            const cvFile = (cvInput.files && cvInput.files[0]) ? cvInput.files[0].name : 'Seçilmedi';
+            const dipFile = (dipInput.files && dipInput.files[0]) ? dipInput.files[0].name : 'Seçilmedi';
+            const subject = encodeURIComponent(`İş Başvurusu: ${name} - ${role}`);
+            const body = encodeURIComponent(`Ad Soyad: ${name}\nE-posta: ${email}\nTelefon: ${phone}\nPozisyon: ${role}\nSeçilen CV: ${cvFile}\nSeçilen Diploma: ${dipFile}\n\nÖn Yazı:\n${note}`);
+            window.location.href = `mailto:canmartdilkom@gmail.com?subject=${subject}&body=${body}`;
+            if (typeof showToast === 'function') showToast('E-posta uygulamanız hazır başvuruyla açılıyor...');
+        };
+
+        document.addEventListener('DOMContentLoaded', () => {
+            if (typeof bindSpotlights === 'function') bindSpotlights();
+            if (window.lucide) lucide.createIcons();
+        });
+    </script>
+</body>
+</html>
